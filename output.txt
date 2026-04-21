@@ -1,0 +1,76 @@
+Sumit  Patnaik  
+Near Post Office,  Bissam Cuttack(765019)  | Ph: (91) 9337391815 | sum itpatnaik2798@gmail.com | http://www.linkedin.com/in/sumit2798  
+Profile  
+· Experienced and certified professional with a strong background in Siebel CRM, Java, and modern cloud 
+technologies. Skilled in CRM customization, integration, and OpenUI development with a focus on 
+performance and usability. Currently expanding expertise i nto Java microservices and modern backend 
+architectures. Proven ability to manage end -to-end enterprise implementations and contribute to 
+OSS/BSS solutions. Known for quick learning, adaptability, and a proactive approach to solving 
+business -critical probl ems. Active on LinkedIn with a growing professional network and strong 
+communication skills.  
+Experience  
+STAFF CO NSULTANT  | ORACLE  | AUGUST 2023 – PRESENT  
+PROJECT NAME : BATELCO TRANSFORMATION  
+· Built a  Custom Enterprise  Grade Siebel Dashboard with Siebel and Open  UI framework for showing 
+single stop for handling multiple views  in a single view with dynamic UI representation . 
+· Helped in translation  build  from single tier hierarchy to multiple tier hierarchy which can be 
+maintained same across the RODOD and DBX Solution .  
+· Built a Java Business Based Service  famously known as JBS to handle SQL transaction directly from 
+Siebel . 
+· Build some of the enterprise product like Datacenter and Business Continuity and maintained the 
+Order Management System  
+· Configuration and Setting up of Most telco -modules like Loyalty  , Account, Contact , Order ,Service 
+Request , Field Service , Approval Management .  
+· Build all fundamentals of REST API implementation of SIEBEL REST API (first time implementation in 
+project ) Setting up Basic Auth , Made both Outbound and Inbound API in Siebel  
+· AI Integration of Siebel like GSAT implementation, Transcribing , Image Extraction.  
+· OTP Implementatio n with security AES -256 
+· JDBC Connection for S iebel to all other system.  
+SYSTEM E NGINEER  | TCS | MAY 2021 – AUGUST 2023 
+PROJECT NAME: MTN  DIGITAL TRANS  
+· Created a  integration and structural format for onboarding staff customer with discount matrix by 
+connecting CRM with ERP to get Staff Details .  
+· Built Workflows and Server Side Scripting for the Day to day routine .  
+· Configured RCR jobs to make day to day routine of WF.  
+· Supported to the Production from L1 to L3 Support  
+· Built a Kafka Pipeline to make Custome r Interaction fruitful using  Apache Nifi,  Python Kafka and  
+MongoDB . 
+· UI Level Modification using Siebel Open  UI and Applet Level Changes . 
+Page 2 · Bulk Ordering Process through RCR jobs to make Operation run smoothly(Over 100000 records per 
+day)  
+Education  
+B.TECH . IN COMPUTER SCIENCE | MAY  2021 |GIET UNIVERSITY , GUNUPUR , RAYAGADA  
+(8.64 CGPA)  
+12TH IN SCIENCE | JUNE 2017  |VIDWNAN COLLEGE , JEYPORE , KORAPUT  
+(75% CHSE Board)  
+10TH | MAY 2015  |NEW LIFE ENGLISH MEDIUM , BISSAM CUTTACK , RAYAGADA  
+(76% ICSE Board)  
+Skills & Abilities  
+· Siebel IP2021, IP2024  
+· Python  
+· Java  
+· Embedded C  
+· Data Science  and Machine Learning  · Database  Management and Pipelining  
+· Vector Database  
+· Kafka  
+· Cloud Infrastructure  
+· Visual Builder/OJET  
+Certifications  
+▪ Oracle Siebel Associate Certifief ed, Oracle Siebel Pro fessional Certified .  
+▪ Oracle Cloud Infrastructure 2023 Certified   Data Science Professional . 
+▪ Oracle Redwood Application 2023 Certified Developer Associate  
+▪ Oracle Certified Professional: Java SE 17 Developer  
+▪ Oracle Cloud Infrastructure 2024 Generative AI Certified Professional  
+▪ Oracle Cloud Infrastructure 2024 Certified AI Foundations Associate  
+▪ TMForum Foundation Certification  
+Self Initiatives  
+▪ Database using Golang : Tried to build a File Based Database system using Golang  
+▪ Create Auto Header Template in Python: In Siebel , we often used BI system to build template and 
+fill it . Tried to make Python Code which will fill the template based on the SQL and send mail to 
+the customer  
+▪ File Versioning System: I built a Versioning System which will keep a track of file transfer in 
+between Siebel to keep log like js , css who last modified and added.  
+▪ Learn t about Fuzzy Search Implementation within CRM and use case around it .  
+▪ VBC based Query to make calls easier  
+Activities and Interests  
+Watching Anime, Series , Reading whitepapers and technical blog. Learning new technology  
