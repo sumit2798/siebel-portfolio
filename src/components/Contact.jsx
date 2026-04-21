@@ -25,7 +25,7 @@ const Contact = () => {
             <Users className="w-5 h-5" />
             <span className="hidden sm:inline">LinkedIn</span>
           </a>
-          <a href="#" className="text-textMuted hover:text-textMain transition-colors flex items-center space-x-2">
+          <a href="https://github.com/sumit2798" target="_blank" rel="noopener noreferrer" className="text-textMuted hover:text-textMain transition-colors flex items-center space-x-2">
             <Code className="w-5 h-5" />
             <span className="hidden sm:inline">GitHub</span>
           </a>
