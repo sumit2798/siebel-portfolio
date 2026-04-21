@@ -105,6 +105,52 @@ const SystemArchitecture = () => {
             />
           </ReactFlow>
         </div>
+
+        {/* Textual Execution Breakdown */}
+        <div className="mt-16">
+          <h3 className="text-2xl font-bold tracking-tight mb-8">How This Architecture Drives Scale</h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="p-6 bg-surface/50 rounded-xl border border-surfaceHover hover:border-primary/50 transition-colors">
+              <div className="text-blue-400 font-bold text-lg mb-3 flex items-center space-x-3">
+                 <span className="w-7 h-7 rounded-full bg-blue-400/10 flex items-center justify-center text-sm border border-blue-400/20">1</span>
+                 <span>Capture & Entry</span>
+              </div>
+              <p className="text-sm text-textMuted leading-relaxed">
+                Complex enterprise interactions and ERP sync requests trigger natively through customized <strong>Siebel Open UI</strong> dashboards, preventing initial overhead latency.
+              </p>
+            </div>
+            
+            <div className="p-6 bg-surface/50 rounded-xl border border-surfaceHover hover:border-orange-400/50 transition-colors">
+              <div className="text-orange-400 font-bold text-lg mb-3 flex items-center space-x-3">
+                 <span className="w-7 h-7 rounded-full bg-orange-400/10 flex items-center justify-center text-sm border border-orange-400/20">2</span>
+                 <span>Orchestration</span>
+              </div>
+              <p className="text-sm text-textMuted leading-relaxed">
+                Instead of freezing the UI thread, <strong>Workflow Manager</strong> passes complex tasks to local <strong>Java Business Services (JBS)</strong> which handle heavy SQL safely in the background.
+              </p>
+            </div>
+
+            <div className="p-6 bg-surface/50 rounded-xl border border-surfaceHover hover:border-teal-400/50 transition-colors">
+              <div className="text-teal-400 font-bold text-lg mb-3 flex items-center space-x-3">
+                 <span className="w-7 h-7 rounded-full bg-teal-400/10 flex items-center justify-center text-sm border border-teal-400/20">3</span>
+                 <span>Event Streaming</span>
+              </div>
+              <p className="text-sm text-textMuted leading-relaxed">
+                Asynchronous payloads are dispatched. <strong>Apache NiFi</strong> securely extracts and routes them into <strong>Kafka</strong> topics, decoupling the legacy CRM from traffic bottlenecks.
+              </p>
+            </div>
+
+            <div className="p-6 bg-surface/50 rounded-xl border border-surfaceHover hover:border-green-500/50 transition-colors">
+              <div className="text-green-500 font-bold text-lg mb-3 flex items-center space-x-3">
+                 <span className="w-7 h-7 rounded-full bg-green-500/10 flex items-center justify-center text-sm border border-green-500/20">4</span>
+                 <span>AI-Ready Data Sink</span>
+              </div>
+              <p className="text-sm text-textMuted leading-relaxed">
+                Kafka consumers format and drop events into high-availability <strong>MongoDB Vector Stores</strong>, instantly preparing historical CRM records for enterprise Machine Learning inference.
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );
