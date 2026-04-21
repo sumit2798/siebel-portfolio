@@ -4,22 +4,46 @@ import { BookOpen } from 'lucide-react';
 
 const articles = [
   {
-    title: "How Siebel Query Execution Actually Works",
-    summary: "A deep dive into the Object Manager, SQL generation, and how specific business component search specifications translate into Oracle execution plans.",
-    date: "Mar 12, 2026",
-    readTime: "8 min read"
+    title: "High-Throughput Bulk Ordering in Siebel CRM",
+    summary: "Exploring a Proof of Concept utilizing Kafka & Virtual Threads to drastically improve bulk transaction pipeline constraints in telco architectures.",
+    date: "Dec 30, 2025",
+    readTime: "Technical Concept",
+    link: "https://www.linkedin.com/in/sumit2798/recent-activity/articles/"
   },
   {
-    title: "B+ Tree Indexing Explained in Oracle",
-    summary: "Visualizing block reads and understanding why adding an index isn't always the silver bullet for CRM performance degradation.",
-    date: "Feb 28, 2026",
-    readTime: "12 min read"
+    title: "Vector Database - Introduction",
+    summary: "Starting a series on Vector architectures and how AI models and systems natively understand and map high-dimensional data.",
+    date: "Dec 26, 2025",
+    readTime: "Part 1 of 4",
+    link: "https://www.linkedin.com/in/sumit2798/recent-activity/articles/"
   },
   {
-    title: "Heap Memory vs Threads in CRM Systems",
-    summary: "Analyzing JVM behavior within Java Business Services and how thread pooling prevents application server crashes under heavy load.",
-    date: "Jan 15, 2026",
-    readTime: "10 min read"
+    title: "Vector - Schemas and Mistakes",
+    summary: "How to properly design vector and metadata schemas, and common structural mistakes engineering teams make when integrating vector indices.",
+    date: "Dec 27, 2025",
+    readTime: "Part 2 of 4",
+    link: "https://www.linkedin.com/in/sumit2798/recent-activity/articles/"
+  },
+  {
+    title: "Vector - AI Understanding",
+    summary: "Explaining three fundamental concepts that are often mentioned but rarely explained properly regarding AI context mapping.",
+    date: "Dec 27, 2025",
+    readTime: "Part 3 of 4",
+    link: "https://www.linkedin.com/in/sumit2798/recent-activity/articles/"
+  },
+  {
+    title: "Vector - Where and how?",
+    summary: "The final part of the vector series discussing the exact infrastructural placement: Where do vectors actually sit within an enterprise stack?",
+    date: "Dec 27, 2025",
+    readTime: "Part 4 of 4",
+    link: "https://www.linkedin.com/in/sumit2798/recent-activity/articles/"
+  },
+  {
+    title: "Utilizing OJET Component in Siebel",
+    summary: "Strategic approaches, informational guides, and workarounds for rendering Oracle JET (OJET) elements effectively inside a Siebel UI structure.",
+    date: "Nov 15, 2025",
+    readTime: "Architecture",
+    link: "https://www.linkedin.com/in/sumit2798/recent-activity/articles/"
   }
 ];
 
@@ -34,15 +58,18 @@ const Insights = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {articles.map((article, idx) => (
-            <motion.div 
+            <motion.a 
+              href={article.link}
+              target="_blank"
+              rel="noopener noreferrer"
               key={idx}
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: idx * 0.1 }}
-              className="group cursor-pointer"
+              className="group cursor-pointer block"
             >
-              <div className="h-full bg-surface rounded-xl p-6 border border-surfaceHover group-hover:border-primary/50 transition-all flex flex-col">
+              <div className="h-full bg-surface rounded-xl p-6 border border-surfaceHover group-hover:border-primary/50 transition-all flex flex-col hover:shadow-lg hover:shadow-primary/5">
                 <div className="flex items-center space-x-2 text-xs text-textMuted mb-4">
                   <BookOpen className="w-4 h-4" />
                   <span>{article.date}</span>
@@ -54,10 +81,10 @@ const Insights = () => {
                   {article.summary}
                 </p>
                 <div className="mt-6 pt-4 border-t border-background font-medium text-sm text-primary flex items-center">
-                  Read Article <span className="ml-2 group-hover:translate-x-1 transition-transform">→</span>
+                  Read on LinkedIn <span className="ml-2 group-hover:translate-x-1 transition-transform">→</span>
                 </div>
               </div>
-            </motion.div>
+            </motion.a>
           ))}
         </div>
       </div>
